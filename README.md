@@ -8,7 +8,7 @@
 
 <p></p>
 
-$\color{#143085}\large{\text{PLAY LAMBYLAND}}$ <br>
+$\color{#143085}\large{\text{PLAY}}$ <br>
 
 <p></p>
 
