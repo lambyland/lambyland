@@ -13,7 +13,7 @@ $\color{#143085}\large{\text{PLAY}}$ <br>
 <p></p>
 
 <p align="center">
-    <img src="https://files.catbox.moe/xzw743.png" alt="Description" width="400" href=".">
+<a href="https://lambyland.net/" title="LambyLand"><img src="https://files.catbox.moe/xzw743.png" width="400" height="400"></a>
 </p>
 
 <p></p>
